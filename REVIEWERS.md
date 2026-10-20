@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: PP-SPEC-040: Proof of Efficacy Mapping to NIST AI 100-2
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
