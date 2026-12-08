@@ -1,11 +1,14 @@
 # PP-SPEC-040: Proof of Efficacy Mapping to NIST AI 100-2
 
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
 | Field | Value |
 |---|---|
-| Status | DRAFT v0.1 |
+| Status | DRAFT v0.2 |
 | Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
-| License | CC BY 4.0 (earlier releases Apache License 2.0) |
+| License | CC BY 4.0 |
 | Maps to | NIST AI 100-2, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -108,7 +111,7 @@ No affiliation, endorsement, certification, or sponsorship by NIST is implied.
 
 NIST AI 100-2 is an external NIST publication. NIST remains the authoritative source for its content and terminology.
 
-This mapping cites and summarizes NIST concepts for interoperability and does not substantially reproduce the publication. This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This mapping cites and summarizes NIST concepts for interoperability and does not substantially reproduce the publication. This Proof Protocol mapping is independently authored and licensed under CC BY 4.0 (see LICENSE.md). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 NIST names, publication identifiers, and any third-party material appearing in NIST publications remain subject to their applicable terms.
 
